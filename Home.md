@@ -11,3 +11,4 @@
 * [react 官方文件](https://zh-hant.reactjs.org/docs/getting-started.html)
 * [Using TypeScript in React](https://pjchender.blogspot.com/2020/07/typescript-react-using-typescript-in.html)
 * [如何将TypeScript与React结合起来使用](https://typescript.bootcss.com/tutorials/react.html)
+* [Hosting SQLite databases on Github Pages](https://phiresky.github.io/blog/2021/hosting-sqlite-databases-on-github-pages/)
